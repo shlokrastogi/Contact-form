@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <title>
+            Form
+        </title>
+    </head>
+
+    <body>
+        <div id="contact">
+            <div id="label"><b>Contact Us</b></div>
+            <form>
+                <div class="section1">
+                
+                    <div>
+                <label for="fname">First Name
+                    <span class="req">*</span>
+                </label><br>
+                <input type="text" class="inputbox" id="fname" name="fname" required>
+                    </div>
+
+                    <div>
+                
+                <label for="lname">Last Name
+                    <span class="req">*</span>
+                </label><br>
+                <input type="text" class="inputbox" id="lname" name="lname" required><br>
+                    </div>
+
+                </div>
+
+                
+                <label for="email">Email Address
+                    <span class="req">*</span>
+                </label><br>
+                <input type="text" class="inputbox" id="email" name="email" required><br>
+
+
+                <label for="query">Query Type
+                    <span class="req">*</span>
+                </label><br><br>
+                
+                <div class="section2">
+
+                    <div>
+                <input type="radio" id="general_enquiry" class="checkbox" name="query" value="general Enquiry" required>
+
+                <label for="general_enquiry">General Enquiry</label><br>
+                    </div>
+                    <div>
+                <input type="radio" id="support_request" class="checkbox" name="query" value="support Request" required>
+                <label for="support_request" >Support Request</label><br>
+                    </div>
+                </div>
+
+                <label for="message">Message
+                    <span class="req">*</span>
+                </label><br>
+                <textarea name="message" class="inputbox" style="width: 100%; height: 15vh;" required></textarea><br>
+
+
+                <label for="consent" id="consent_statement">
+                <input type="checkbox" id="consent" name="consent" required>
+                I consent to being contacted by the team <span class="req">*</span>
+                </label>
+
+
+                <button id="submit" name="submit">Submit</button>
+                <br><br>
+                
+
+            </form>
+        </div>
+    </body>
+</html>
